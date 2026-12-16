@@ -2,7 +2,7 @@
 
 An event study of how Indian bank stocks respond to Reserve Bank of India (RBI) Monetary Policy Committee (MPC) announcements, and whether abnormal volatility persists afterwards.
 
-Author: Sharvi Chaudhari, B.Tech 2nd year, National Institute of Technology Karnataka, Surathkal | sharvic03@gmail.com | [GitHub](https://github.com/chaudharisharvi03-cloud)
+Author: Sharvi Chaudhari, B.Tech 2nd year, National Institute of Technology Karnataka, Surathkal | sharvikamlakarchaudhari.251ds029@nitk.edu.in| [GitHub](https://github.com/chaudharisharvi03-cloud)
 Summary write-up: [`summary.pdf`](summary.pdf)
 
 ## Research question
