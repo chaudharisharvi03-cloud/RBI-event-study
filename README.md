@@ -2,7 +2,7 @@
 
 An event study of how Indian bank stocks respond to Reserve Bank of India (RBI) Monetary Policy Committee (MPC) announcements, and whether abnormal volatility persists afterwards.
 
-Author: Sharvi Chaudhari, B.Tech 2nd year, National Institute of Technology Karnataka, Surathkal | sharvikamlakarchaudhari.251ds029@nitk.edu.in| [GitHub](https://github.com/chaudharisharvi03-cloud)
+Author: Sharvi Chaudhari, B.Tech 2nd year, National Institute of Technology Karnataka, Surathkal | sharvikamlakarchaudhari.251ds029@nitk.edu.in | [GitHub](https://github.com/chaudharisharvi03-cloud)
 Summary write-up: [`summary.pdf`](summary.pdf)
 
 ## Research question
@@ -63,6 +63,18 @@ The full tables are in `results/`.
 - **Hikes (7 events):** point estimates are larger and positive at announcement (CAR[0,+1] = +0.44%, CAR[0,+5] = +0.78%), but none is significant (all p > 0.26). Seven events is too few to conclude anything.
 - **Without the 2020 COVID-era meetings (46 events):** results are unchanged. No window has a p-value below 0.26.
 
+**Poll-based surprise (5 events).** For the five events with a sourced poll median, I compared CAR[0,+1] with the surprise (actual change minus poll median, in bps). Details are in `results/poll_surprise.csv` and `results/figure_surprise.png`.
+
+| Event | Surprise (bps) | CAR[0,+1] (%) |
+|---|---|---|
+| 2019-08-07 | -10 | -1.53 |
+| 2019-12-05 | +25 | -2.17 |
+| 2023-04-06 | -25 | -1.03 |
+| 2025-06-06 | -25 | +1.69 |
+| 2026-10-07 | 0 | +1.88 |
+
+The reactions vary in sign and size with no clear pattern. The two events with the same surprise (-25 bps, April 2023 and June 2025) had opposite reactions. A line fitted through the five points has a slope of -0.037% per bp (p = 0.50), which with five events says almost nothing. I treat this as descriptive only, and a larger set of poll medians is the next step.
+
 Figure: `results/figure_event_study.png` shows the average abnormal return, the cumulative average abnormal return and the volatility measure with 95% bands.
 
 ## Event list and the "unexpected" flag
@@ -90,7 +102,7 @@ Four flagged events are too few for a statistical comparison, so I describe them
 
 - **Low power.** 48 events, about two thirds of them holds that should move prices little.
 - **Pooled average.** Cuts, hikes and holds are averaged together, which can hide opposite-signed responses.
-- **Surprise is only partly measured.** Poll-based surprise is available for five events. A full poll-based surprise series is the main next step.
+- **Surprise is only partly measured.** Poll-based surprise is available for five events. A full poll-based surprise series, covering more events, is the main next step.
 - **Stance and communication.** Several meetings changed the stance or signalled future moves with no change in the repo rate, which `change_bps` cannot capture.
 - **Overlapping news.** Some events coincide with major global news, such as the 2020 COVID shock, the 2022 inflation period and the 2026 West Asia conflict.
 - **Daily data.** Daily returns cannot show how fast prices adjust within the announcement day.
